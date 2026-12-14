@@ -1,0 +1,7 @@
+# секрети обробника заявок
+src/api/config.php
+docs/api/config.php
+*.log
+__pycache__/
+.DS_Store
+node_modules/

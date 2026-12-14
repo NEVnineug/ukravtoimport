@@ -1,0 +1,3 @@
+<FilesMatch "\.(log|example\.php)$">
+  Require all denied
+</FilesMatch>
